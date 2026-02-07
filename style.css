@@ -10,6 +10,7 @@
   --secondary-color: #c1c3c2;
   --accent-color: #aeb0af;
   --sidebar-color: #1e1f21;
+  --mainSection-color: #afb0b4;
   /* text-decoration */
   --primary-text: capitalize;
   /* fonts */
@@ -43,10 +44,6 @@
 #search {
   font-size: 14px;
 }
-.herosection {
-  color: var(--accent-color);
-}
-
 .sidebarMenu {
   margin-top: 22%;
   display: flex;
@@ -100,4 +97,95 @@
 }
 .sidebarText {
   font-size: 14px;
+}
+
+.herosection {
+  width: 80%;
+  color: var(--accent-color);
+}
+.geminiNavbar {
+  display: flex;
+  justify-content: space-between;
+  padding: 22px 15px;
+}
+.geminiNavbar h1 {
+  font-size: 20px;
+  font-weight: 600;
+  text-transform: var(--primary-text);
+}
+.navProfile {
+  width: 2.5%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+img {
+  width: 100%;
+  border-radius: 50%;
+}
+
+.geminiContent {
+  /* border: 2px solid white; */
+  height: 90vh;
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  gap: 5%;
+  padding-left: 20%;
+  color: var(--mainSection-color);
+}
+.geminiCont {
+  padding-left: 22px;
+}
+.geminiCont h3 {
+  font-size: 24px;
+  text-transform: var(--primary-text);
+  font-weight: 400;
+}
+.geminiCont h1 {
+  font-size: 36px;
+  font-weight: 400;
+  margin-top: 1%;
+}
+
+.geminiSearch {
+  /* border: 2px solid white; */
+  width: 70%;
+  height: 120px;
+  border-radius: 35px;
+  background-color: var(--sidebar-color);
+}
+.gemInput {
+  padding: 10px 5px;
+}
+input {
+  background-color: transparent;
+  width: 100%;
+  border: none;
+  outline: none;
+  /* border: 1px solid black; */
+  padding: 18px 22px;
+  color: var(--accent-color);
+  font-size: 18px;
+}
+input::placeholder {
+  font-size: 15px;
+  color: var(--mainSection-color);
+}
+
+.gemIcons {
+  padding: 0px 22px;
+  display: flex;
+  justify-content: space-between;
+}
+.gemplus {
+  display: flex;
+  align-items: center;
+  gap: 40%;
+}
+
+.tools {
+  display: flex;
+  align-items: center;
+  gap: 10px;
 }
