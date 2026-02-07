@@ -1,0 +1,103 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+:root {
+  /* color */
+  --primary-color: #000000;
+  --secondary-color: #c1c3c2;
+  --accent-color: #aeb0af;
+  --sidebar-color: #1e1f21;
+  /* text-decoration */
+  --primary-text: capitalize;
+  /* fonts */
+  --primary-font: google-font;
+}
+
+@font-face {
+  font-family: google-font;
+  src: url("fonts/GoogleSansFlex-VariableFont_GRAD\,ROND\,opsz\,slnt\,wdth\,wght.ttf");
+}
+
+.mainContainer {
+  width: 100%;
+  height: 100vh;
+  background-color: var(--primary-color);
+  font-family: var(--primary-font);
+  display: flex;
+}
+
+.sidebar {
+  width: 20%;
+  background-color: var(--sidebar-color);
+  color: var(--secondary-color);
+  padding: 30px 26px;
+}
+.sidebarContent {
+  display: flex;
+  justify-content: space-between;
+}
+#bar,
+#search {
+  font-size: 14px;
+}
+.herosection {
+  color: var(--accent-color);
+}
+
+.sidebarMenu {
+  margin-top: 22%;
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+.sidebarText {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.sidebarPara {
+  text-transform: var(--primary-text);
+  font-size: 14px;
+}
+
+.sidebarGems {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 12%;
+}
+.gem {
+  text-transform: var(--primary-text);
+  font-size: 14px;
+  font-weight: bold;
+}
+
+.chats {
+  margin-top: 12%;
+}
+.chat {
+  text-transform: var(--primary-text);
+  font-size: 14px;
+  font-weight: bold;
+}
+.chats ul {
+  list-style: none;
+  margin-top: 8%;
+}
+.chats ul li {
+  font-size: 14px;
+  text-transform: var(--primary-text);
+}
+
+.sidebarSetting {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-top: 170%;
+}
+.sidebarText {
+  font-size: 14px;
+}
